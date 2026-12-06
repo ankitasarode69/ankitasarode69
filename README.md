@@ -148,9 +148,9 @@ Computer Engineering Student | Data Analytics Enthusiast | AWS Learner
   <br>
   📱 Phone: 9404684221
   <br>
-  💼 LinkedIn: Add your LinkedIn profile URL
+  💼 LinkedIn: https://www.linkedin.com/in/ankita-sarode-954800340/
   <br>
-  💻 GitHub: Add your GitHub profile URL
+  💻 GitHub: https://github.com/ankitasarode69
 </p>
 
 ---
