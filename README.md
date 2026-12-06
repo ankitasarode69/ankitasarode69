@@ -44,6 +44,11 @@ Computer Engineering Student | Data Analytics Enthusiast | AWS Learner
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ankitasarode69&theme=tokyonight&hide_border=true"/>
+</p>
+
+
 
 
 - 🎓 Third-year B.Tech Computer Engineering student.
@@ -99,19 +104,7 @@ Computer Engineering Student | Data Analytics Enthusiast | AWS Learner
 
 **Technologies:** MySQL, HTML, CSS, JavaScript.
 
-### 3. Line Following Robot
 
-- Developed a sensor-based robot to follow a predefined path.
-- Worked on sensor integration, testing, and basic control logic.
-
-**Technologies:** Arduino, Sensors, Embedded Systems.
-
-### 4. Cabin Automation System
-
-- Collaborated with a team to develop a cabin automation project.
-- Explored automated system operations and practical implementation.
-
-**Technologies:** Arduino, IR Sensors, DC Motors, Motor Driver, Embedded C/C++.
 
 ---
 
