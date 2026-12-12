@@ -105,32 +105,6 @@ Computer Engineering Student | Data Analytics Enthusiast | AWS Learner
 **Technologies:** MySQL, HTML, CSS, JavaScript.
 
 
-
----
-
-## 💼 Experience
-
-### Data Analytics Intern – TechRedy IT Solutions, Nashik
-
-- Worked with real-world datasets to generate data-driven business insights.
-- Created charts, graphs, and KPI reports to communicate analytical findings.
-- Documented analysis procedures, findings, and recommendations.
-- Collaborated with team members to understand business requirements.
-- Presented analytical results through reports and visualizations.
-
----
-
-## 🏆 Achievements & Leadership
-
-- **ACM-W Chairperson:** Leading and coordinating the ACM-W Student Chapter.
-- **ACM Summit – NMIMS Indore:** Participated in technical discussions on computing and emerging technologies.
-- **Technical Event Core Team – D. Y. Patil College:** Contributed to event coordination and execution.
-- **Smart India Hackathon:** Organized and coordinated SIH activities.
-- **Poster Making Competition:** Organized a poster-making competition for students.
-- **Line Following Robot Competition:** Participated in a robotics competition at AISSMS College.
-
----
-
 ## 📈 Current Learning Goals
 
 - Data Analytics
